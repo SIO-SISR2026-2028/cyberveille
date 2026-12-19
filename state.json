@@ -2,73 +2,73 @@
  "sources": {
   "certfr": {
    "ok": true,
-   "lastCheck": 1797650988408,
+   "lastCheck": 1797672903108,
    "lastError": null,
    "feedUrl": "https://cert.cyber.gouv.fr/feed/"
   },
   "cnil": {
    "ok": true,
-   "lastCheck": 1797650988665,
+   "lastCheck": 1797672903389,
    "lastError": null,
    "feedUrl": "https://www.cnil.fr/fr/rss.xml"
   },
   "numerama": {
    "ok": true,
-   "lastCheck": 1797650988701,
+   "lastCheck": 1797672903236,
    "lastError": null,
    "feedUrl": "https://www.numerama.com/cyberguerre/feed/"
   },
   "zataz": {
    "ok": true,
-   "lastCheck": 1797650989076,
+   "lastCheck": 1797672903533,
    "lastError": null,
    "feedUrl": "https://www.zataz.com/feed/"
   },
   "cybermalveillance": {
    "ok": true,
-   "lastCheck": 1797650988471,
+   "lastCheck": 1797672902994,
    "lastError": null,
    "feedUrl": "https://www.cybermalveillance.gouv.fr/feed/atom-flux-actualites"
   },
   "cyberattaque": {
    "ok": true,
-   "lastCheck": 1797650989592,
+   "lastCheck": 1797672904126,
    "lastError": null,
    "feedUrl": "https://www.cyberattaque.org/feed/"
   },
   "lemagit": {
    "ok": true,
-   "lastCheck": 1797650989163,
+   "lastCheck": 1797672903491,
    "lastError": null,
    "feedUrl": "https://www.lemagit.fr/rss/ContentSyndication.xml"
   },
   "bleeping": {
    "ok": true,
-   "lastCheck": 1797650989244,
+   "lastCheck": 1797672903573,
    "lastError": null,
    "feedUrl": "https://www.bleepingcomputer.com/feed/"
   },
   "zdnetfr": {
    "ok": true,
-   "lastCheck": 1797650989591,
+   "lastCheck": 1797672903889,
    "lastError": null,
    "feedUrl": "https://www.zdnet.fr/feeds/rss/actualites/"
   },
   "undernews": {
    "ok": true,
-   "lastCheck": 1797650989839,
+   "lastCheck": 1797672904395,
    "lastError": null,
    "feedUrl": "https://www.undernews.fr/feed"
   },
   "thn": {
    "ok": true,
-   "lastCheck": 1797650989564,
+   "lastCheck": 1797672903958,
    "lastError": null,
    "feedUrl": "https://feeds.feedburner.com/TheHackersNews"
   },
   "securityweek": {
    "ok": true,
-   "lastCheck": 1797650989280,
+   "lastCheck": 1797672903601,
    "lastError": null,
    "feedUrl": "https://www.securityweek.com/feed/"
   },
@@ -78,26 +78,26 @@
    "lastError": "Status code 403"
   },
   "gsm": {
-   "ok": true,
-   "lastCheck": 1797650989982,
-   "lastError": null,
+   "ok": false,
+   "lastCheck": 1797672922790,
+   "lastError": "The operation was aborted due to timeout",
    "feedUrl": "https://www.globalsecuritymag.fr/spip.php?page=backend"
   },
   "therecord": {
    "ok": true,
-   "lastCheck": 1797650989329,
+   "lastCheck": 1797672903658,
    "lastError": null,
    "feedUrl": "https://therecord.media/feed"
   },
   "darkreading": {
    "ok": true,
-   "lastCheck": 1797650989890,
+   "lastCheck": 1797672904001,
    "lastError": null,
    "feedUrl": "https://www.darkreading.com/rss.xml"
   },
   "lmi": {
    "ok": true,
-   "lastCheck": 1797650990211,
+   "lastCheck": 1797672904554,
    "lastError": null,
    "feedUrl": "https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml"
   },
@@ -108,7 +108,7 @@
   },
   "nextink": {
    "ok": true,
-   "lastCheck": 1797650990556,
+   "lastCheck": 1797672905199,
    "lastError": null,
    "feedUrl": "https://next.ink/feed/"
   },
@@ -120,13 +120,13 @@
   },
   "anssi": {
    "ok": true,
-   "lastCheck": 1797650989025,
+   "lastCheck": 1797672903347,
    "lastError": null,
    "feedUrl": "https://cyber.gouv.fr/actualites/rss/"
   },
   "itconnect": {
    "ok": true,
-   "lastCheck": 1797650990478,
+   "lastCheck": 1797672904712,
    "lastError": null,
    "feedUrl": "https://www.it-connect.fr/feed/"
   },
@@ -142,10 +142,10 @@
   }
  },
  "lastTest": {
-  "at": 1797589899058,
+  "at": 1797672956774,
   "ok": true,
-  "n": 20
+  "n": 14
  },
- "lastMail": 1797589899058,
- "lastMailDate": "2026-12-18"
+ "lastMail": 1797672956773,
+ "lastMailDate": "2026-12-19"
 }
